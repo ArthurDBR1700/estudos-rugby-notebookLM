@@ -59,7 +59,7 @@ Também foi utilizado o recurso de resumo em áudio para gerar um vídeo com uma
 
 ### Pesquisa sobre benefícios
 
-![Benefícios]()
+![Benefícios](https://github.com/ArthurDBR1700/estudos-rugby-notebookLM/blob/main/Captura%20de%20tela%202026-07-16%20151404.png)
 
 ## Conclusão
 
