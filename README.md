@@ -55,11 +55,11 @@ Também foi utilizado o recurso de resumo em áudio para gerar um vídeo com uma
 
 ### Pesquisa sobre campeonatos
 
-![Campeonatos](imagens/notebooklm-campeonatos.png)
+![Campeonatos](https://github.com/ArthurDBR1700/estudos-rugby-notebookLM/blob/main/Captura%20de%20tela%202026-07-16%20151251.png)
 
 ### Pesquisa sobre benefícios
 
-![Benefícios](imagens/notebooklm-beneficios.png)
+![Benefícios]()
 
 ## Conclusão
 
